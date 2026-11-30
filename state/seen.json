@@ -4672,11 +4672,6 @@
 "rss:https://www.tokenpost.kr/news/ai/438871": 1794802620.9198842,
 "rss:https://www.tokenpost.kr/news/cryptocurrency/438873": 1794802585.7719152,
 "rss:https://www.tokenpost.kr/news/cryptocurrency/438874": 1794802545.4863591,
-"finnhub:8764267": 1794802544.8193095,
-"rss:https://www.tokenpost.kr/news/cryptocurrency/438865": 1794802544.8193083,
-"kucoin:354183": 1794801711.2012937,
-"rss:https://www.tokenpost.kr/news/market/438862": 1794801711.2012928,
-"rss:https://www.tokenpost.kr/news/general/438863": 1794801711.2012918,
 "finnhub:8824898": 1795917653.4811108,
 "finnhub:8824897": 1795917654.3920753,
 "finnhub:8824998": 1795920341.042701,
@@ -4772,5 +4767,6 @@
 "rss:https://www.blockmedia.co.kr/?p=1172030": 1796010339.8255637,
 "finnhub:8830046": 1796010339.8255649,
 "rss:https://www.blockmedia.co.kr/?p=1172039": 1796010340.820695,
-"finnhub:8829946": 1796010384.2986174
+"finnhub:8829946": 1796010384.2986174,
+"rss:47cf52c2-03e2-4d1a-8e29-3b89988c791b": 1796012145.116798
 }
