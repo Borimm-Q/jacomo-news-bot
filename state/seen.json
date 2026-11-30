@@ -4447,10 +4447,6 @@
 "rss:https://www.tokenpost.kr/news/ai/439095": 1794831370.3578978,
 "rss:https://www.tokenpost.kr/news/market/439090": 1794831369.5696201,
 "rss:c2afbcec-60b8-456d-bc96-c25c287cf663": 1794831369.5696187,
-"rss:https://www.tokenpost.kr/news/policy/439080": 1794830626.3754778,
-"rss:https://www.tokenpost.kr/news/cryptocurrency/439083": 1794830583.5800982,
-"rss:https://www.tokenpost.kr/news/cryptocurrency/439084": 1794830544.296611,
-"rss:https://www.tokenpost.kr/news/economy/439086": 1794830506.5707648,
 "finnhub:8824898": 1795917653.4811108,
 "finnhub:8824897": 1795917654.3920753,
 "finnhub:8824998": 1795920341.042701,
@@ -4598,5 +4594,6 @@
 "rss:https://decrypt.co/?p=384239": 1796039150.449644,
 "rss:https://www.blockmedia.co.kr/?p=1172038": 1796039197.4310884,
 "binance:5a326408b6404d69b474f3fab7acfa66": 1796039242.258677,
-"finnhub:8831490": 1796040063.8215024
+"finnhub:8831490": 1796040063.8215024,
+"rss:https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite": 1796040938.2679772
 }
