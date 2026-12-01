@@ -3717,16 +3717,6 @@
 "finnhub:8771073": 1794934865.8630009,
 "finnhub:8771067": 1794934865.8630004,
 "finnhub:8771069": 1794934865.862999,
-"rss:https://www.tokenpost.kr/news/cryptocurrency/439919": 1794934276.587234,
-"rss:https://www.tokenpost.kr/news/cryptocurrency/439921": 1794934225.9017684,
-"rss:https://www.tokenpost.kr/news/cryptocurrency/439923": 1794934173.6069787,
-"rss:https://www.tokenpost.kr/news/cryptocurrency/439925": 1794934127.6889691,
-"rss:https://www.tokenpost.kr/news/market/439926": 1794934096.2431598,
-"rss:https://www.tokenpost.kr/news/economy/439927": 1794934059.9803183,
-"rss:https://decrypt.co/?p=383443": 1794934017.664041,
-"rss:https://www.tokenpost.kr/news/blockchain/439929": 1794933963.5917013,
-"rss:0705bba3-8521-59cb-bc45-138d38fea6cf": 1794933962.520376,
-"rss:https://cointelegraph.com/markets/bitcoin-drops-25-nvidia-stock-risks-new-5-month-low-q3-earnings": 1794933962.520375,
 "finnhub:8824898": 1795917653.4811108,
 "finnhub:8824897": 1795917654.3920753,
 "finnhub:8824998": 1795920341.042701,
@@ -4297,5 +4287,8 @@
 "finnhub:8836942": 1796142739.198521,
 "finnhub:8836948": 1796142770.6853323,
 "finnhub:8837048": 1796143543.5987391,
-"binance:a259777ee4104befa3daba5c1eadc7b5": 1796143544.4867976
+"binance:a259777ee4104befa3daba5c1eadc7b5": 1796143544.4867976,
+"rss:cf74fd50-7d21-511a-a8b8-16137daa4b09": 1796144457.310856,
+"finnhub:8837050": 1796144457.3108578,
+"finnhub:8837051": 1796144457.3108582
 }
