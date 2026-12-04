@@ -1951,13 +1951,6 @@
 "rss:https://www.tokenpost.kr/news/economy/441672": 1795195868.7291746,
 "rss:https://www.tokenpost.kr/news/cryptocurrency/441675": 1795195868.7291734,
 "rss:https://www.tokenpost.kr/news/cryptocurrency/441715": 1795195868.729172,
-"rss:https://www.tokenpost.kr/news/cryptocurrency/441682": 1795195264.3955233,
-"rss:https://www.tokenpost.kr/news/cryptocurrency/441694": 1795195228.6134572,
-"rss:https://www.tokenpost.kr/news/economy/441696": 1795195180.0170414,
-"rss:https://www.tokenpost.kr/news/economy/441697": 1795195132.2124069,
-"rss:https://cointelegraph.com/markets/bitcoin-falls-below-60k-for-first-time-since-july-amid-broader-market-selloff": 1795195086.5347688,
-"rss:https://www.tokenpost.kr/news/economy/441706": 1795195028.6018772,
-"rss:https://www.tokenpost.kr/news/market/441707": 1795194996.3960302,
 "finnhub:8824898": 1795917653.4811108,
 "finnhub:8824897": 1795917654.3920753,
 "finnhub:8824998": 1795920341.042701,
@@ -3406,5 +3399,7 @@
 "finnhub:8851149": 1796403808.5574608,
 "rss:https://www.blockmedia.co.kr/?p=1174770": 1796404548.6195736,
 "rss:https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes": 1796404549.734169,
-"finnhub:8851249": 1796404594.1524491
+"finnhub:8851249": 1796404594.1524491,
+"rss:https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision": 1796405453.4025323,
+"finnhub:8851350": 1796405453.4025333
 }
