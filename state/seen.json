@@ -1958,13 +1958,6 @@
 "rss:https://cointelegraph.com/markets/bitcoin-falls-below-60k-for-first-time-since-july-amid-broader-market-selloff": 1795195086.5347688,
 "rss:https://www.tokenpost.kr/news/economy/441706": 1795195028.6018772,
 "rss:https://www.tokenpost.kr/news/market/441707": 1795194996.3960302,
-"rss:https://www.tokenpost.kr/news/cryptocurrency/441708": 1795194956.5694706,
-"finnhub:8785082": 1795194955.6412187,
-"rss:https://decrypt.co/?p=383702": 1795194955.6412177,
-"rss:https://www.tokenpost.kr/news/economy/441692": 1795194955.6412168,
-"rss:https://www.blockmedia.co.kr/?p=1168733": 1795194955.6412165,
-"rss:https://www.tokenpost.kr/news/cryptocurrency/441698": 1795194955.6412117,
-"finnhub:8785184": 1795194955.6412103,
 "finnhub:8824898": 1795917653.4811108,
 "finnhub:8824897": 1795917654.3920753,
 "finnhub:8824998": 1795920341.042701,
@@ -3410,5 +3403,8 @@
 "rss:https://decrypt.co/?p=384555": 1796403683.6549716,
 "rss:2479b902-b737-5344-a61a-ce8c7728a313": 1796403716.5571525,
 "finnhub:8851147": 1796403767.0913925,
-"finnhub:8851149": 1796403808.5574608
+"finnhub:8851149": 1796403808.5574608,
+"rss:https://www.blockmedia.co.kr/?p=1174770": 1796404548.6195736,
+"rss:https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes": 1796404549.734169,
+"finnhub:8851249": 1796404594.1524491
 }
