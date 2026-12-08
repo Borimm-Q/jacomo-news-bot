@@ -1182,11 +1182,6 @@
 "finnhub:8798902": 1795483858.9521935,
 "finnhub:8799653": 1795483858.952193,
 "finnhub:8798785": 1795483858.9521916,
-"finnhub:8798784": 1795483297.241869,
-"finnhub:8799863": 1795483256.413004,
-"rss:https://cointelegraph.com/magazine/ai-agents-are-using-credit-cards-where-does-that-leave-crypto": 1795483213.3997676,
-"rss:https://cointelegraph.com/news/strategy-buy-457-bitcoin-btc-treasury-losses": 1795483159.8354518,
-"finnhub:8799648": 1795483101.5599217,
 "finnhub:8824898": 1795917653.4811108,
 "finnhub:8824897": 1795917654.3920753,
 "finnhub:8824998": 1795920341.042701,
@@ -3208,5 +3203,7 @@
 "binance:b3eb06ad744b4398911a103d94d288c6": 1796692555.6444457,
 "finnhub:8867156": 1796692556.714995,
 "finnhub:8867155": 1796692597.23421,
-"finnhub:8867157": 1796692651.5410335
+"finnhub:8867157": 1796692651.5410335,
+"finnhub:8867256": 1796693448.968911,
+"rss:https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning": 1796693449.8978825
 }
