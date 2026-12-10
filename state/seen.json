@@ -364,8 +364,6 @@
 "finnhub:8814144": 1795716939.8365932,
 "finnhub:8814143": 1795716939.0702202,
 "finnhub:8814042": 1795716053.0274863,
-"rss:https://cointelegraph.com/markets/crypto-hawkish-fed-risks-december-meltdown": 1795715144.4225929,
-"finnhub:8813942": 1795715143.4669101,
 "finnhub:8824898": 1795917653.4811108,
 "finnhub:8824897": 1795917654.3920753,
 "finnhub:8824998": 1795920341.042701,
@@ -3152,5 +3150,9 @@
 "rss:8ef50a48-b70e-50ba-87ef-40df996f1a84": 1796924019.4472554,
 "rss:https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push": 1796924064.0977376,
 "finnhub:8879951": 1796924121.4388819,
-"finnhub:8879740": 1796924161.7716756
+"finnhub:8879740": 1796924161.7716756,
+"rss:https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets": 1796924799.5073967,
+"rss:32088202-40c4-5381-b469-33c312c283d3": 1796924800.5909953,
+"finnhub:8879954": 1796924846.1621888,
+"finnhub:8879953": 1796924895.1484122
 }
