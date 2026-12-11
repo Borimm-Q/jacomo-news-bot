@@ -226,7 +226,6 @@
 "rss:https://cointelegraph.com/news/bluefin-shut-down-perps-refocus-spot-trading-tokenized-rwas": 1795776400.5823781,
 "rss:https://www.blockmedia.co.kr/?p=1171302": 1795776400.5823777,
 "rss:cf302f74-1ab1-5fd5-bbb7-946c72180beb": 1795776400.582376,
-"rss:https://decrypt.co/?p=384104": 1795775452.8660707,
 "finnhub:8824898": 1795917653.4811108,
 "finnhub:8824897": 1795917654.3920753,
 "finnhub:8824998": 1795920341.042701,
@@ -3207,5 +3206,7 @@
 "rss:https://www.blockmedia.co.kr/?p=1177985": 1796984162.4479651,
 "finnhub:8883259": 1796984162.4479666,
 "rss:https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration": 1796984163.545584,
-"finnhub:8883258": 1796984216.552752
+"finnhub:8883258": 1796984216.552752,
+"finnhub:8883359": 1796985066.152272,
+"finnhub:8883358": 1796985066.8911383
 }
