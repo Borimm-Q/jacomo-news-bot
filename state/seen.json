@@ -1,10 +1,4 @@
 {
-"rss:https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash": 1796814987.9106162,
-"rss:https://www.blockmedia.co.kr/?p=1176631": 1796814987.910617,
-"rss:b517bd45-334d-5127-ae88-6d24cf63dac7": 1796814987.9106176,
-"finnhub:8873728": 1796814987.9106183,
-"finnhub:8873628": 1796814988.6957777,
-"finnhub:8873731": 1796815843.757735,
 "finnhub:8873732": 1796816737.3809881,
 "finnhub:8873733": 1796816738.2983983,
 "finnhub:8873837": 1796817661.8449194,
@@ -2896,5 +2890,6 @@
 "finnhub:8938281": 1798023729.4895232,
 "rss:https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group": 1798023730.4692144,
 "rss:https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas": 1798024551.7106957,
-"finnhub:8938280": 1798024551.710697
+"finnhub:8938280": 1798024551.710697,
+"finnhub:8938381": 1798025485.3845344
 }
